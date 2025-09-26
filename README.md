@@ -12,7 +12,7 @@ Edit this README file to include a brief biography of yourself. Your README shou
 Hi, my name is **Xiaoxin He**, you can also call me Charlotte. 
 
 ## Education
-I graduated from **Fudan University** with degrees in political science and journalism.
+I graduated from **Fudan University** with degrees in political science and journalism.  
 Currently, I am a graduate student in the _MAPSS-Sociology_ track at UChicago. 
 
 ## Research Interests
@@ -24,7 +24,7 @@ Currently, I am a graduate student in the _MAPSS-Sociology_ track at UChicago.
 I worked as an **AI product manager** in tech in Beijing for a year.
 
 ## Programming Experiences
-Recently, I started to learn Python and R. 
+Recently, I started to learn Python and R.  
 I did not have much background in programming, but I believe I will make progress this quarter. 
 
 ### Links
@@ -33,6 +33,14 @@ Here is my Linkedin Profile: [XiaoxinHe's Linkedin](https://www.linkedin.com/in/
 ### Photos
 My photo is as follows:
 ![XiaoxinHe's Photo](./XiaoxinHe'sPhoto.jpeg)
+
+## Summary and Reflection
+- Since this was a simple task, I did not clone the repository to my local computer.  
+- Instead, I created a new branch directly on GitHub and edited the README online.  
+- After making the changes, I committed the revisions and pushed them to the repository.  
+
+- In this assignment, I learned how to create lists and insert photos and links.  
+- Now I have a better understanding of how to format a README document.  
 
 ## 📚  Resources 
 * [A short video explaining what GitHub is](https://www.youtube.com/watch?v=w3jLJU7DT5E&feature=youtu.be) 
