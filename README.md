@@ -12,8 +12,8 @@ Edit this README file to include a brief biography of yourself. Your README shou
 Hi, my name is **Xiaoxin He**, you can also call me Charlotte. 
 
 ## Education
-I graduated from **Fudan University** with degrees in political science and journalism,
-and currently in the _MAPSS-Sociology_ track at UChicago. 
+I graduated from **Fudan University** with degrees in political science and journalism.
+Currently, I am a graduate student in the _MAPSS-Sociology_ track at UChicago. 
 
 ## Research Interests
 - Political Parties
