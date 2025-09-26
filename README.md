@@ -30,8 +30,7 @@ I did not have much foundation in programming, but I believe I will make progres
 ### Links and Photos
 Here is my Linkedin Profile: [XiaoxinHe's Linkedin](https://www.linkedin.com/in/xiaoxin-h-b45990118/)
 My photo is as follows:
-
-
+[XiaoxinHe's Photo](./XiaoxinHe's Photo.jpeg)
 
 ## 📚  Resources 
 * [A short video explaining what GitHub is](https://www.youtube.com/watch?v=w3jLJU7DT5E&feature=youtu.be) 
