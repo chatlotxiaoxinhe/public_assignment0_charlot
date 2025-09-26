@@ -25,7 +25,7 @@ I worked as an **AI product manager** in tech in Beijing for a year.
 
 ## Programming Experiences
 Recently, I started to learn Python and R. 
-I did not have much foundation in programming, but I believe I will make progress in this quarter. 
+I did not have much background in programming, but I believe I will make progress this quarter. 
 
 ### Links
 Here is my Linkedin Profile: [XiaoxinHe's Linkedin](https://www.linkedin.com/in/xiaoxin-h-b45990118/)
