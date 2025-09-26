@@ -21,14 +21,16 @@ Currently, I am a graduate student in the _MAPSS-Sociology_ track at UChicago.
 - Social Media
 
 ## Professional Experiences
-I had worked as an **AI product manager** in tech for a year.
+I worked as an **AI product manager** in tech in Beijing for a year.
 
 ## Programming Experiences
-Recently I strated to learn Python and R. 
+Recently, I started to learn Python and R. 
 I did not have much foundation in programming, but I believe I will make progress in this quarter. 
 
-### Links and Photos
+### Links
 Here is my Linkedin Profile: [XiaoxinHe's Linkedin](https://www.linkedin.com/in/xiaoxin-h-b45990118/)
+
+### Photos
 My photo is as follows:
 ![XiaoxinHe's Photo](./XiaoxinHe'sPhoto.jpeg)
 
