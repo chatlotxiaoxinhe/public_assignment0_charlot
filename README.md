@@ -8,6 +8,29 @@ Edit this README file to include a brief biography of yourself. Your README shou
 * Links
 * A summary and reflection of the Git/GitHub workflow you adopted for this homework, and of your experience with Markdown (e.g., provide a summary of the workflow you adopted, and add some comments about something new you learned, something that surprised you, etc.)
 
+# Biography
+Hi, my name is **Xiaoxin He**, you can also call me Charlotte. 
+
+## Education
+I graduated from **Fudan University** with degrees in political science and journalism,
+and currently in the _MAPSS-Sociology_ track at UChicago. 
+
+## Research Interests
+- Political Parties
+  - Niche Parties
+- Social Media
+
+## Professional Experiences
+I had worked as an **AI product manager** in tech for a year.
+
+## Programming Experiences
+Recently I strated to learn Python and R. 
+I did not have much foundation in programming, but I believe I will make progress in this quarter. 
+
+### Links and Photos
+Here is my Linkedin Profile: [XiaoxinHe's Linkedin](https://www.linkedin.com/in/xiaoxin-h-b45990118/)
+My photo is as follows:
+
 
 
 ## 📚  Resources 
